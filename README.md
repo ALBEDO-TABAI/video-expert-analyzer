@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.1.0-blue" alt="Version">
-  <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0"></a>
   <img src="https://img.shields.io/badge/python-3.9+-yellow" alt="Python">
   <img src="https://img.shields.io/badge/AI-Gemini%203.0%20%7C%20Kimi%202.5%20%7C%20Claude-purple" alt="AI Models">
 </p>
@@ -330,4 +330,4 @@ python3 scripts/download_douyin.py "<抖音链接>" ./video.mp4
 
 ## 📜 License
 
-MIT License - 自由使用和修改
+[MITNC-1.0](LICENSE)
